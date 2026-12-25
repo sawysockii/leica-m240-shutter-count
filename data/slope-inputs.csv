@@ -1,0 +1,212 @@
+Slot,R,Group
+0,3,Accepted
+1,5,Accepted
+2,8,Accepted
+3,9,Accepted
+4,25,Accepted
+5,26,Accepted
+6,35,Accepted
+7,38,Accepted
+8,39,Accepted
+9,41,Accepted
+10,44,Accepted
+11,45,Accepted
+12,46,Accepted
+13,51,Accepted
+14,58,Accepted
+15,60,Accepted
+16,62,Accepted
+17,63,Accepted
+18,67,Accepted
+19,71,Accepted
+20,75,Accepted
+21,76,Accepted
+22,77,Accepted
+23,86,Accepted
+24,131,Accepted
+25,133,Accepted
+26,134,Accepted
+27,142,Accepted
+28,152,Accepted
+29,153,Accepted
+30,163,Accepted
+31,164,Accepted
+32,166,Accepted
+33,167,Accepted
+34,168,Accepted
+35,172,Accepted
+36,174,Accepted
+37,175,Accepted
+38,176,Accepted
+39,179,Accepted
+40,179,Accepted
+41,181,Accepted
+42,187,Accepted
+43,188,Accepted
+44,191,Accepted
+45,194,Accepted
+46,198,Accepted
+47,199,Accepted
+48,200,Accepted
+49,204,Accepted
+50,236,Accepted
+51,238,Accepted
+52,241,Accepted
+53,250,Accepted
+54,251,Accepted
+55,253,Accepted
+56,255,Accepted
+57,261,Accepted
+58,262,Accepted
+59,264,Accepted
+60,266,Accepted
+61,267,Accepted
+62,269,Accepted
+63,271,Accepted
+64,273,Accepted
+65,277,Accepted
+66,280,Accepted
+67,283,Accepted
+68,284,Accepted
+69,285,Accepted
+70,292,Accepted
+71,294,Accepted
+72,296,Accepted
+73,298,Accepted
+74,305,Accepted
+75,306,Accepted
+76,308,Accepted
+77,316,Accepted
+78,317,Accepted
+79,339,Accepted
+80,340,Accepted
+81,342,Accepted
+82,344,Accepted
+83,350,Accepted
+84,352,Accepted
+85,353,Accepted
+86,355,Accepted
+87,356,Accepted
+88,357,Accepted
+89,360,Accepted
+90,362,Accepted
+91,365,Accepted
+92,368,Accepted
+93,377,Accepted
+94,382,Accepted
+95,435,Accepted
+96,447,Accepted
+97,450,Accepted
+98,456,Accepted
+99,466,Accepted
+100,469,Accepted
+101,472,Accepted
+102,412,Accepted
+103,414,Accepted
+104,421,Accepted
+105,428,Accepted
+106,429,Accepted
+107,438,Accepted
+108,443,Accepted
+109,449,Accepted
+110,454,Accepted
+111,459,Accepted
+112,460,Accepted
+113,463,Accepted
+114,464,Accepted
+115,468,Accepted
+116,486,Accepted
+117,487,Accepted
+118,492,Accepted
+119,493,Accepted
+120,495,Accepted
+121,496,Accepted
+122,500,Accepted
+123,503,Accepted
+124,506,Accepted
+125,508,Accepted
+126,510,Accepted
+127,511,Accepted
+128,513,Accepted
+129,515,Accepted
+130,518,Accepted
+131,519,Accepted
+132,522,Accepted
+133,526,Accepted
+134,529,Accepted
+135,531,Accepted
+136,535,Accepted
+137,536,Accepted
+138,537,Accepted
+139,539,Accepted
+140,542,Accepted
+141,544,Accepted
+142,568,Accepted
+143,576,Accepted
+144,577,Accepted
+145,581,Accepted
+146,582,Accepted
+147,588,Accepted
+148,622,Accepted
+149,625,Accepted
+150,631,Accepted
+151,643,Rejected traces 151-399
+157,755,Rejected traces 151-399
+159,34549,Rejected traces 151-399
+161,729,Rejected traces 151-399
+162,772,Rejected traces 151-399
+169,936,Rejected traces 151-399
+172,817,Rejected traces 151-399
+175,33536,Rejected traces 151-399
+176,866,Rejected traces 151-399
+187,1920,Rejected traces 151-399
+190,944,Rejected traces 151-399
+191,817,Rejected traces 151-399
+192,819,Rejected traces 151-399
+193,1975,Rejected traces 151-399
+199,1985,Rejected traces 151-399
+205,976,Rejected traces 151-399
+213,1593,Rejected traces 151-399
+220,1340,Rejected traces 151-399
+221,1120,Rejected traces 151-399
+230,3624,Rejected traces 151-399
+231,1178,Rejected traces 151-399
+238,1774,Rejected traces 151-399
+240,1206,Rejected traces 151-399
+245,1235,Rejected traces 151-399
+246,1219,Rejected traces 151-399
+264,1329,Rejected traces 151-399
+275,1430,Rejected traces 151-399
+277,1445,Rejected traces 151-399
+292,1373,Rejected traces 151-399
+307,1587,Rejected traces 151-399
+314,1889,Rejected traces 151-399
+316,1912,Rejected traces 151-399
+319,1673,Rejected traces 151-399
+330,1200,Rejected traces 151-399
+332,1846,Rejected traces 151-399
+337,1713,Rejected traces 151-399
+341,1813,Rejected traces 151-399
+342,3927,Rejected traces 151-399
+357,1886,Rejected traces 151-399
+360,1899,Rejected traces 151-399
+365,1926,Rejected traces 151-399
+367,1940,Rejected traces 151-399
+379,1971,Rejected traces 151-399
+381,1724,Rejected traces 151-399
+389,2034,Rejected traces 151-399
+391,1974,Rejected traces 151-399
+394,4081,Rejected traces 151-399
+402,3028,Rejected traces 400-511
+406,2849,Rejected traces 400-511
+410,2842,Rejected traces 400-511
+414,2853,Rejected traces 400-511
+420,3958,Rejected traces 400-511
+421,2871,Rejected traces 400-511
+426,2907,Rejected traces 400-511
+428,3936,Rejected traces 400-511
+433,2989,Rejected traces 400-511
+445,2981,Rejected traces 400-511
+455,3107,Rejected traces 400-511
+458,3118,Rejected traces 400-511
+501,3458,Rejected traces 400-511

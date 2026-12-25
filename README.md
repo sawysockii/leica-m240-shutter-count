@@ -602,8 +602,6 @@ I’ve no complaints whatsoever. The camera had a few scuffs and somebody had be
 
 Although lately I keep catching myself thinking that the perfect camera for me would probably be the black-and-white one. The M Monochrom. Typ 246…
 
-If you have a question, please leave a [comment under the article](https://sawysockii.github.io/leica-m240-shutter-count/#comments). I’ll do my best to answer.
-
 **P.S.** Remember the handgrip? I still don’t know whether the Leica Multifunctional Handgrip M (No. 14495) has a UART controller of its own. If you know anything about it, please let me know.
 
 ## Outro
